@@ -1,0 +1,16 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Airflow runtime artifacts
+logs/
+tmp/
+venv/
+.venv/
+
+workdir/
+
+.airflow/
+.airflow-env/
+.sbom-env/
